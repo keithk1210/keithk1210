@@ -1,60 +1,45 @@
-# Hi there! 👋
+# Hi, I'm Keith 👋
 
-I'm Keith Kreschollek, a passionate Computer Science major and Music minor, combining technology and creativity to explore the fascinating realms of childhood development. Currently, I'm diving deep into a psychological research project where I program web applications to study and understand how children develop and grow.
+I'm an **IT Specialist at Brandshopper**. I build the integrations, data pipelines, and test suites that connect our e-commerce platforms with our ERP. Lately that means migrating a multi-storefront Magento 1.9 / OpenMage operation to **BigCommerce**, while **Odoo** stays the system of record.
 
-## 🚀 About Me
+I graduated from **Lehigh University** with a degree in Computer Science and a minor in Music. While I was there, I built browser-based experiments for a child-development psychology lab.
 
-- 🎓 **Education:** 
-  - **Major:** Computer Science
-  - **Minor:** Music
+## 🔧 What I've been working on
 
-- 🧠 **Current Project:** 
-  - Working on a psychological research project programming web apps to study childhood development.
+**E-commerce platform migration (OpenMage → BigCommerce)**
+- **Connectors:** sync products, customers, and orders from OpenMage to BigCommerce multi-storefront, including incremental delta syncs.
+- **Reconciliation tools:** find and fix drift between Magento and BigCommerce in products, tax classes, custom URLs, customer emails, order channels, and order status.
+- **Cleanup scripts:** handle variant SKUs, orphaned products, visibility rules, test orders, and metafield ownership.
+- **Storefront work:** customizations to a BigCommerce Cornerstone theme, plus GraphQL tooling for search and pricing fixes.
 
-- 🎶 **Interests:**
-  - Bridging the gap between technology and psychology.
-  - Exploring the interplay between music and cognitive development.
+**ERP integration (Odoo 15)**
+- **Odoo ↔ OpenMage product sync:** a standalone Python service that replaces a legacy Odoo 8 module, covering new products, cost and BOM-cost syncs, and scheduled jobs.
+- **Data fixes:** one-off and recurring fixes over XML-RPC, such as marketplace order address corrections.
+- **Infrastructure:** setting up and maintaining the Odoo 15 environment on Docker.
 
-## 🛠️ Skills
+**Testing and QA**
+- **Odoo 15 test suite:** a large end-to-end suite in Python, using Selenium and later Playwright.
+- **Internal web app tests:** Selenium + pytest end-to-end tests.
 
-### Programming Languages:
-- Python
-- JavaScript
-- HTML/CSS
+**Internal tools**
+- **Flask apps:** a packing-bench shipping station (Shippo), a mobile label generator, and a mobile Odoo front end.
 
-### Web Development:
-- React
-- Node.js
-- Flask
+## 🧪 Earlier work: research and school
 
-### Tools & Technologies:
-- Git & GitHub
-- Docker
-- SQL & NoSQL databases
+- **Psychology research web apps:** jsPsych tasks for studying child development, including Stop-It touchscreen, the Iowa Gambling Task, BART, and choice reaction time. I also ran webcam eye-tracking experiments with a modified [WebGazer](https://github.com/keithk1210/WebGazerModified).
+- **Coursework and projects:** OCR, document image enhancement with GANs, full-stack web apps, and Java systems projects.
+- **For fun:** a [Piano Tiles](https://github.com/keithk1210/Piano-Tiles-Keith) clone with a [MIDI → level converter](https://github.com/keithk1210/MIDI-To-Piano-Tiles-JSON), Minecraft mods, and a MusicXML converter. Music and code tend to end up together.
 
-### Other:
-- Data Analysis
-- UX/UI Design
-- Music Composition & Theory
+## 🛠️ Tools I use day to day
 
-## 🌱 What I'm Learning
+**Languages:** Python · TypeScript / JavaScript · PHP · Java · SQL
+**Platforms:** BigCommerce (REST & GraphQL) · Odoo 15 · Magento 1.9 / OpenMage
+**Frameworks & tools:** Flask · Selenium · Playwright · pytest · jsPsych · Docker · Git
 
-- Advanced machine learning techniques.
-- New web development frameworks.
-- The psychological principles of childhood development.
-
-## 🔗 Connect with Me
+## 🔗 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/keith-kreschollek/)
 
-## 🎵 Fun Fact
-
-When I'm not coding or conducting research, you can find me composing music or playing the piano.
-
-## 💬 Let's Collaborate!
-
-I'm always open to new projects, collaborations, or just a friendly chat. Feel free to reach out!
-
 ---
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=keithk1210&show_icons=true&theme=radical)
+<sub>Most of my day-to-day work lives in private organization repos, so my public activity graph shows only part of it.</sub>
