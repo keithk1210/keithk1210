@@ -16,7 +16,10 @@ A teammate laid the groundwork for the customer and order pipeline. I built most
 - **Reconciliation and cleanup:** wrote tools to find and fix mismatches between Magento and BigCommerce (products, tax classes, custom URLs, customer emails, order channels, order status), plus cleanup scripts for variant SKUs, orphaned products, test orders, and metafields.
 
 **Shipping: Harvey → Shippo**
-- Helped move our warehouse shipping off Harvey and onto a Shippo-based shipping station (Flask). A packer scans a box, and the station checks the address, gets a rate, buys the label, and prints it on the Zebra printer at that bench. It then writes tracking and charges back to the warehouse database. It follows the signature, insurance, and ship-method choices Odoo made for the order, and closes out each carrier at the end of the day.
+
+Helped move our warehouse shipping off Harvey and onto a Shippo-based shipping station (Flask, PostgreSQL, SQL Server). A packer scans a box, and the station checks the address, gets a rate, buys the label, and prints it on the Zebra printer at that bench. It follows the signature, insurance, and ship-method choices Odoo made for the order.
+
+I've merged 19 pull requests into the station. Most of them rework the end-of-day USPS manifests: today's labels only, the right carrier account, a dry-run mode, and a cap of 1,000 labels per manifest. Others add a flagged "Ship anyway" option for addresses that fail validation, email return labels for customer service, write weight and box dimensions back to the warehouse database, and tag every log line with the station, operator, and box.
 
 **Odoo testing**
 - Most of my Odoo 15 work is testing, and testing it well takes deep knowledge of how Odoo works.
