@@ -12,11 +12,6 @@ I graduated from **Lehigh University** with a degree in Computer Science and a m
 - **Cleanup scripts:** handle variant SKUs, orphaned products, visibility rules, test orders, and metafield ownership.
 - **Storefront work:** customizations to a BigCommerce Cornerstone theme, plus GraphQL tooling for search and pricing fixes.
 
-**ERP integration (Odoo 15)**
-- **Odoo ↔ OpenMage product sync:** a standalone Python service that replaces a legacy Odoo 8 module, covering new products, cost and BOM-cost syncs, and scheduled jobs.
-- **Data fixes:** one-off and recurring fixes over XML-RPC, such as marketplace order address corrections.
-- **Infrastructure:** setting up and maintaining the Odoo 15 environment on Docker.
-
 **Internal tools**
 - **Flask apps:** a packing-bench shipping station (Shippo), a mobile label generator, and a mobile Odoo front end.
 
