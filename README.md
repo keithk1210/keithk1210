@@ -20,12 +20,6 @@ I graduated from **Lehigh University** with a degree in Computer Science and a m
 **Internal tools**
 - **Flask apps:** a packing-bench shipping station (Shippo), a mobile label generator, and a mobile Odoo front end.
 
-## 🧪 Earlier work: research and school
-
-- **Psychology research web apps:** jsPsych tasks for studying child development, including Stop-It touchscreen, the Iowa Gambling Task, BART, and choice reaction time. I also ran webcam eye-tracking experiments with a modified [WebGazer](https://github.com/keithk1210/WebGazerModified).
-- **Coursework and projects:** OCR, document image enhancement with GANs, full-stack web apps, and Java systems projects.
-- **For fun:** a [Piano Tiles](https://github.com/keithk1210/Piano-Tiles-Keith) clone with a [MIDI → level converter](https://github.com/keithk1210/MIDI-To-Piano-Tiles-JSON), Minecraft mods, and a MusicXML converter. Music and code tend to end up together.
-
 ## 🛠️ Tools I use day to day
 
 **Languages:** Python · TypeScript / JavaScript · PHP · Java · SQL
