@@ -17,10 +17,6 @@ I graduated from **Lehigh University** with a degree in Computer Science and a m
 - **Data fixes:** one-off and recurring fixes over XML-RPC, such as marketplace order address corrections.
 - **Infrastructure:** setting up and maintaining the Odoo 15 environment on Docker.
 
-**Testing and QA**
-- **Odoo 15 test suite:** a large end-to-end suite in Python, using Selenium and later Playwright.
-- **Internal web app tests:** Selenium + pytest end-to-end tests.
-
 **Internal tools**
 - **Flask apps:** a packing-bench shipping station (Shippo), a mobile label generator, and a mobile Odoo front end.
 
