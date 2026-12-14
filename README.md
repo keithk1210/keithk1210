@@ -21,6 +21,10 @@ Helped move our warehouse shipping off Harvey and onto a Shippo-based shipping s
 
 I've merged 19 pull requests into the station. Most of them rework the end-of-day USPS manifests: today's labels only, the right carrier account, a dry-run mode, and a cap of 1,000 labels per manifest. Others add a flagged "Ship anyway" option for addresses that fail validation, email return labels for customer service, write weight and box dimensions back to the warehouse database, and tag every log line with the station, operator, and box.
 
+**Customer service database (Access → Django)**
+
+Built a Django and PostgreSQL web app on my own to replace the Microsoft Access database our customer service team used (about 400 commits since May 2025). Each sheet the team tracked in Access (unresolved accounts, refunds, replacements, tracer requests, a customer watch list, and a credit card sheet with encrypted card fields) is now a page in the app with search, a full audit trail, and two-factor login. It also links to Odoo, searches live deals with their BigCommerce products, and emails customers whose orders need a signature at delivery.
+
 **Odoo testing**
 - Most of my Odoo 15 work is testing, and testing it well takes deep knowledge of how Odoo works.
 
